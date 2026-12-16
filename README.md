@@ -33,13 +33,9 @@ The university conducts examinations across several affiliated colleges in a wid
 
 ## 📁 Repository Contents
 
-```
-📦 vidyanidhi-exam-dbms/
-├── 📄 README.md                          ← You are here
-├── 📊 Vidyanidhi_University_Database_Design.xlsx   ← Full table structure (all 22 tables)
-├── 📑 Vidyanidhi_University_ER_Diagram.pdf         ← Entity Relationship Diagram
-└── 📄 Vidyanidhi_Mermaid_Table_Definitions.pdf     ← Table definitions reference sheet
-```
+- [Database design workbook](Vidyanidhi_University_Database_Design_submission.xlsx)
+- [Student enrollment PDF](College%20Student%20Enrollment-2026-06-19-043111.pdf)
+- The Mermaid schema is included below in this README.
 
 ---
 
@@ -119,10 +115,9 @@ The Excel workbook contains four sheets:
 | **Relationships** | Every parent-child relationship with cardinality and the business rule behind it (29 relationships total) |
 | **Normalization** | How 1NF, 2NF, and 3NF were applied, plus key design decisions explained |
 
-### 3. Mermaid Table Definitions
-- Ready-to-use table definitions reference document
-- Colour-coded: PK in red, FK in blue, Unique Keys in green
-- Companion to the Mermaid ER diagram code
+### 3. Mermaid table definitions
+
+The diagram source is embedded below. The repository contains one PDF and one workbook.
 
 ---
 
